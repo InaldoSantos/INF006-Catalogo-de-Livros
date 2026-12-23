@@ -1,0 +1,14 @@
+# Binarios gerados na compilacao, nunca versionados
+catalogo
+catalogo.exe
+*.dll
+*.so
+*.o
+*.obj
+
+# Python da interface grafica
+__pycache__/
+*.pyc
+
+# Configuracao local do editor
+.vscode/
