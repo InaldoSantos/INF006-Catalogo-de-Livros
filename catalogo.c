@@ -5,8 +5,10 @@
  * Catalogo de Livros - versao propria por etapas
  *
  * Etapa 1 aprovada em 23/12/2026: nucleo de ordenacao em C.
- * Etapa 2: operacoes do catalogo para a interface chamar via ctypes,
- * mantendo cadastro e exclusao no escopo, decisao do Inaldo em 23/12/2026.
+ * Etapa 2 aprovada em 23/12/2026: operacoes do catalogo para a
+ * interface chamar via ctypes, mantendo cadastro e exclusao no escopo.
+ * Etapa 3: o mesmo arquivo compila como biblioteca da interface
+ * Tkinter, com CATALOGO_SEM_MAIN tirando o main de demonstracao.
  *
  * Conceitos das aulas aplicados aqui:
  * - struct para modelar um livro (Jose Dihego, Aula 004)
@@ -148,7 +150,12 @@ void imprimirCatalogo(const char *titulo, const Livro livros[], int n) {
     }
 }
 
-/* Demonstracao no terminal das Etapas 1 e 2, sem interface ainda. */
+/*
+ * Demonstracao no terminal das Etapas 1 e 2. Na Etapa 3, a biblioteca
+ * da interface compila com CATALOGO_SEM_MAIN e este main fica de fora,
+ * porque biblioteca nao tem ponto de entrada de programa.
+ */
+#ifndef CATALOGO_SEM_MAIN
 int main(void) {
     Livro catalogo[] = {
         {"Dom Casmurro", 39.90f},
@@ -185,3 +192,4 @@ int main(void) {
 
     return 0;
 }
+#endif /* CATALOGO_SEM_MAIN */
