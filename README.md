@@ -84,11 +84,13 @@ gcc -Wall -Wextra -std=c11 catalogo.c -o catalogo.exe
 
 ## Origem e créditos
 
-Este projeto é uma versão própria de estudo e portfólio, refeita etapa por etapa para entender cada parte, sem fork da versão entregue. A versão da equipe ficou no repositório [Erisson00/Catalogo_de_Livros](https://github.com/Erisson00/Catalogo_de_Livros), com backend em C, interface Tkinter em Python chamando uma DLL por `ctypes`, cadastro, exclusão e ordenação. Os créditos à atividade, à equipe e ao repositório original ficam registrados aqui; os nomes completos dos integrantes entram quando forem confirmados.
+Este projeto é uma versão própria de estudo e portfólio, refeita etapa por etapa para entender cada parte, sem fork da versão entregue. A versão da equipe ficou no repositório [Erisson00/Catalogo_de_Livros](https://github.com/Erisson00/Catalogo_de_Livros), com backend em C, interface Tkinter em Python chamando uma DLL por `ctypes`, cadastro, exclusão e ordenação.
+
+A equipe da versão entregue foi Rosinaldo dos Santos, Jamile Oliveira, Erisson Conceição e Vitor Augusto Seixas. Naquela versão, Rosinaldo participou de tudo um pouco: backend, interface, testes e apresentação.
 
 ## Etapas
 
-- Etapa 0, origem, créditos e decisões: caminho, ritmo, escopo e integração decididos em 23/12/2026; nomes completos da equipe aguardando confirmação para os créditos.
+- Etapa 0, origem, créditos e decisões: aprovada. Caminho, ritmo, escopo e integração decididos em 23/12/2026 e créditos completos da equipe registrados em 28/12/2026.
 - Etapa 1, núcleo de ordenação em C: aprovada em 23/12/2026.
 - Etapa 2, operações do catálogo em C: aprovada em 23/12/2026.
 - Etapa 3, integração e interface gráfica: aprovada em 28/12/2026. Interface Tkinter em Python chamando o C por `ctypes`, com cadastro, exclusão e ordenação, e script para compilar a DLL no Windows sem versionar binário.
