@@ -6,6 +6,8 @@ A atividade pede ordenar um catálogo de livros por nome ou preço, em ordem cre
 
 Aqui, o desenho é outro: um único Insertion Sort atende aos 4 critérios, porque o critério fica isolado em funções de comparação passadas por ponteiro de função. A janela Tkinter em Python cadastra, exclui e ordena chamando o backend em C por `ctypes`, então o algoritmo e a remoção rodam de verdade em C, e não numa reescrita em Python.
 
+![Interface do Catálogo de Livros ordenada por nome crescente](docs/interface.png)
+
 ## Estrutura do projeto
 
 | Arquivo | Papel |
@@ -15,6 +17,7 @@ Aqui, o desenho é outro: um único Insertion Sort atende aos 4 critérios, porq
 | `compilar_dll.bat` | Script do Windows que compila a `catalogo.dll` a partir do `catalogo.c`, conferindo o GCC antes. |
 | `testes.py` | Testes automatizados da integração, pelo mesmo caminho que a janela usa. |
 | `.gitignore` | Binários gerados na compilação fora do repositório: a biblioteca é compilada na máquina de quem roda. |
+| `docs/interface.png` | Captura da janela rodando no Windows, com o catálogo ordenado pelo backend em C. |
 
 ## Como abrir a interface gráfica
 
